@@ -1,0 +1,38 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "BZ",
+  "name": "Belize"
+ },
+ "at": "2026-12-05T08:56:46Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 7644,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 7644,
+   "bytes": 595669
+  }
+ ],
+ "bytes": 595669,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 833,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 833,
+    "bytes": 59468
+   }
+  ],
+  "bytes": 59468,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-bz",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
